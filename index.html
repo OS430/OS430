@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaVerse · 多语种沉浸式学习平台</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 登录/注册页 -->
+    <section id="authView" class="auth-view">
+        <div class="auth-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="auth-card">
+            <div class="auth-brand">
+                <div class="logo-mark">LV</div>
+                <h1>LinguaVerse</h1>
+                <p>沉浸式多语种学习 · 开启你的语言宇宙</p>
+            </div>
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-tab="login">登录</button>
+                <button class="tab-btn" data-tab="register">注册</button>
+            </div>
+            <form id="loginForm" class="auth-form active">
+                <div class="field">
+                    <label>邮箱 / 用户名</label>
+                    <input type="text" id="loginEmail" placeholder="you@lingua.world" required>
+                </div>
+                <div class="field">
+                    <label>密码</label>
+                    <input type="password" id="loginPwd" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-primary">进入学习</button>
+                <p class="auth-hint">演示账号：demo@lingua.world / 123456</p>
+            </form>
+            <form id="registerForm" class="auth-form">
+                <div class="field">
+                    <label>昵称</label>
+                    <input type="text" id="regName" placeholder="你的昵称" required>
+                </div>
+                <div class="field">
+                    <label>邮箱</label>
+                    <input type="email" id="regEmail" placeholder="you@lingua.world" required>
+                </div>
+                <div class="field">
+                    <label>密码</label>
+                    <input type="password" id="regPwd" placeholder="设置6位以上密码" required>
+                </div>
+                <div class="field">
+                    <label>首选学习语言</label>
+                    <select id="regLang">
+                        <option value="en">英语 English</option>
+                        <option value="ja">日语 日本語</option>
+                        <option value="ko">韩语 한국어</option>
+                        <option value="fr">法语 Français</option>
+                        <option value="es">西班牙语 Español</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">创建账号</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 主应用 -->
+    <div id="appView" class="app-view hidden">
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <div class="logo-mark sm">LV</div>
+                <span>LinguaVerse</span>
+            </div>
+            <nav class="nav-list">
+                <a class="nav-item active" data-route="dashboard">
+                    <svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+                    <span>学习中心</span>
+                </a>
+                <a class="nav-item" data-route="courses">
+                    <svg viewBox="0 0 24 24"><path d="M4 6H2v14a2 2 0 0 0 2 2h14v-2H4V6zm16-4H8a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
+                    <span>课程体系</span>
+                </a>
+                <a class="nav-item" data-route="learn">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+                    <span>互动学习</span>
+                </a>
+                <a class="nav-item" data-route="progress">
+                    <svg viewBox="0 0 24 24"><path d="M3 17h18v2H3v-2zm0-4h6v4H3v-4zm8-4h6v8h-6V9zM3 5h6v6H3V5zm16-2v14h-6V3h6z"/></svg>
+                    <span>进度追踪</span>
+                </a>
+                <a class="nav-item" data-route="path">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 12h3v8h6v-6h2v6h6v-8h3L12 2z"/></svg>
+                    <span>个性路径</span>
+                </a>
+                <a class="nav-item" data-route="community">
+                    <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                    <span>学习社区</span>
+                </a>
+                <a class="nav-item" data-route="achievements">
+                    <svg viewBox="0 0 24 24"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 10.63 21 8.55 21 6V5c0-1.1-.9-2-2-2zM5 8V6h2v3.82C5.84 9.4 5 8.3 5 8zm14 0c0 .3-.84 1.4-2 1.82V6h2v2z"/></svg>
+                    <span>成就激励</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="streak-card">
+                    <div class="streak-flame">🔥</div>
+                    <div>
+                        <div class="streak-num" id="streakNum">0</div>
+                        <div class="streak-label">连续学习天数</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="main">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-toggle" id="menuToggle">☰</button>
+                    <h2 id="pageTitle">学习中心</h2>
+                </div>
+                <div class="topbar-right">
+                    <div class="xp-pill">
+                        <span class="xp-icon">⚡</span>
+                        <span id="xpTotal">0</span> XP
+                    </div>
+                    <div class="user-chip" id="userChip">
+                        <div class="avatar" id="userAvatar">U</div>
+                        <span id="userName">用户</span>
+                    </div>
+                    <button class="icon-btn" id="logoutBtn" title="退出登录">⏻</button>
+                </div>
+            </header>
+            <div class="content" id="content"></div>
+        </main>
+    </div>
+
+    <!-- 通用Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
