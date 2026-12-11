@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi there 👋 I'm OS430
 
-<!--
-**OS430/OS430** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 每天一点输入，一点输出。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📅 今日内容 · 12月11日（周五）
+
+### 🔥 今日主题：把「能跑」变成「能维护」
+
+写完一段能运行的代码只是起点，能被人接手、能被自己三个月后读懂，才算真正完成。
+
+### 💡 今日技术小贴士
+
+Git 分支切换更安全的写法：
+
+```bash
+git switch -c feature/xxx   # 新建并切换到分支
+git switch main             # 切回主分支
+```
+
+`git switch` 只做切换、不会误把未跟踪文件带到新分支，比 `git checkout` 语义更清晰。
+
+### 📚 今日学习
+
+- 读一读 `git log --oneline --graph --all`，用图形化方式回顾项目历史
+- 提交信息遵循「动词 + 对象 + 原因」，如 `fix: 修复空列表导致的崩溃`
+
+### 📝 今日复盘三问
+
+1. 今天解决的最有价值的问题是什么？
+2. 哪一步本可以更早想到？
+3. 明天第一件事做什么？
+
+### ✨ 今日一句
+
+> 简单不是少写代码，而是让每行代码都有存在的理由。
+
+---
+
+## 🧭 关于我
+
+- 🔭 目前在做什么：持续打磨自己的工程能力
+- 🌱 正在学习：Git 工作流、代码可维护性
+- 💬 想聊什么：欢迎在 Issues 里交流
+- 📫 如何联系我：通过 GitHub 私信或开 Issue
+
+---
+
+<sub>本页按日更新，最新内容见顶部「今日内容」。</sub>
